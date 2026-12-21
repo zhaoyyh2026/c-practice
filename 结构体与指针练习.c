@@ -248,17 +248,3 @@ void print(struct node* head)
 		p = p->next;
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
